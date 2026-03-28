@@ -47,7 +47,7 @@ ruff = "^0.9.10"
 optional = true
 
 [tool.poetry.group.docs.dependencies]
-sphinx = "^7.1"
+sphinx = "^8.1"
 sphinx-autodoc-typehints = "^1.25"
 m2r2 = "^0.3"
 tomli = "^2.0"
